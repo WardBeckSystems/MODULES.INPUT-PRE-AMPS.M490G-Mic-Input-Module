@@ -15,6 +15,8 @@ Ward-Beck Systems M490G, 1978|11. Wiki page: [M490G on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [3 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Circuit description
 
 From [1978 - M490G - Mic Input Module (2).pdf](MANUALS/1978%20-%20M490G%20-%20Mic%20Input%20Module%20(2).pdf) pages 2-7 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
